@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/fernandagarcia/source/proyects/Calculadora/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/fernandagarcia/source/proyects/Calculadora/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/Calculadora.app

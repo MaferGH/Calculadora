@@ -1,0 +1,71 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculadora.MainPage">
+
+    <ScrollView>
+        <!-- Apilamos todo verticalmente -->
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+
+            <!-- Pantalla de resultados -->
+            <Entry x:Name="Pantalla"
+                   FontSize="32"
+                   HorizontalOptions="Fill"
+                   HorizontalTextAlignment="End"
+                   IsReadOnly="True"
+                   Placeholder="0" />
+
+            <!-- Cuadrícula de botones -->
+            <Grid RowSpacing="10" ColumnSpacing="10">
+
+                <!-- Definimos filas -->
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <!-- Definimos columnas -->
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- operadores -->
+                <!-- <Button Text="AC" Grid.Row="4" Clicked="Limpiar_Clicked" /> -->
+                <Button Text="/" Grid.Row="1" Grid.Column="4" Clicked="Division_Clicked" />
+                <Button Text="*" Grid.Row="2" Grid.Column="4" Clicked="Multiplicacion_Clicked" />
+                <Button Text="-" Grid.Row="3" Grid.Column="4" Clicked="Resta_Clicked" />
+
+                <!-- Fila 1 -->
+                <Button Text="7" Grid.Row="1" Grid.Column="0" Clicked="Numero_Clicked" />
+                <Button Text="8" Grid.Row="1" Grid.Column="1" Clicked="Numero_Clicked" />
+                <Button Text="9" Grid.Row="1" Grid.Column="2" Clicked="Numero_Clicked" />
+
+                <!-- Fila 2 -->
+                <Button Text="4" Grid.Row="2" Grid.Column="0" Clicked="Numero_Clicked" />
+                <Button Text="5" Grid.Row="2" Grid.Column="1" Clicked="Numero_Clicked" />
+                <Button Text="6" Grid.Row="2" Grid.Column="2" Clicked="Numero_Clicked" />
+
+                <!-- Fila 3 -->
+                <Button Text="1" Grid.Row="3" Grid.Column="0" Clicked="Numero_Clicked" />
+                <Button Text="2" Grid.Row="3" Grid.Column="1" Clicked="Numero_Clicked" />
+                <Button Text="3" Grid.Row="3" Grid.Column="2" Clicked="Numero_Clicked" />
+
+                <!-- Fila 4 -->
+                <Button Text="0" Grid.Row="4" Grid.Column="0" Clicked="Numero_Clicked" />
+                <Button Text="." Grid.Row="4" Grid.Column="1" Clicked="Numero_Clicked" />
+                <Button Text="=" Grid.Row="4" Grid.Column="2" Clicked="Igual_Clicked" />
+                <Button Text="+" Grid.Row="4" Grid.Column="4" Clicked= "Suma_Clicked" />
+
+
+
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
